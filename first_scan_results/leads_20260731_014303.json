@@ -1,0 +1,65 @@
+[
+  {
+    "company_name": "Loop Industries, Inc.  (LOOP)  (CIK 0001504678)",
+    "cik": "0001504678",
+    "industry": "SIC 2800",
+    "sic_code": "2800",
+    "location": "Terrebonne, A8",
+    "matched_keywords": [
+      "recycled PET"
+    ],
+    "filings": [
+      {
+        "form_type": "10-Q",
+        "file_date": "2026-07-14",
+        "url": "https://www.sec.gov/Archives/edgar/data/1504678/000143774926023542/loop20260531_10q.htm",
+        "matched_keyword": "recycled PET"
+      },
+      {
+        "form_type": "10-K",
+        "file_date": "2026-05-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1504678/000143774926018576/loop20260228_10k.htm",
+        "matched_keyword": "recycled PET"
+      }
+    ],
+    "lead_score": 1
+  },
+  {
+    "company_name": "XERIANT, INC.  (XERI)  (CIK 0001481504)",
+    "cik": "0001481504",
+    "industry": "SIC 3721",
+    "sic_code": "3721",
+    "location": "Boca Raton, FL",
+    "matched_keywords": [
+      "recycled PET"
+    ],
+    "filings": [
+      {
+        "form_type": "10-Q",
+        "file_date": "2026-05-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/1481504/000147793226003234/xeri_10q.htm",
+        "matched_keyword": "recycled PET"
+      }
+    ],
+    "lead_score": 1
+  },
+  {
+    "company_name": "ADVANCED DRAINAGE SYSTEMS, INC.  (WMS)  (CIK 0001604028)",
+    "cik": "0001604028",
+    "industry": "Plastics Foam Products",
+    "sic_code": "3086",
+    "location": "Hilliard, OH",
+    "matched_keywords": [
+      "recycled HDPE"
+    ],
+    "filings": [
+      {
+        "form_type": "10-K",
+        "file_date": "2026-05-21",
+        "url": "https://www.sec.gov/Archives/edgar/data/1604028/000160402826000019/wms-20260331.htm",
+        "matched_keyword": "recycled HDPE"
+      }
+    ],
+    "lead_score": 1
+  }
+]
